@@ -20,7 +20,7 @@ Describe the specific help you requested. Examples include explaining an error, 
 
 Provide the important prompts you entered and briefly summarize the useful parts of the responses.
 
-- **My prompt:**  "whats the issue", "whats the issue here", "example code"
+- **My prompt:**  "whats the issue", "whats the issue here", "whats wrong here" "example code"
 - **What the AI suggested:**  "import pandas as pd
 weather = pd.DataFrame({
     "city": ["Boston", "Denver"],
